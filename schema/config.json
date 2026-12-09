@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "inwx-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "sharedSecret",
+        "valueType": "secret",
+        "labelKey": "plugin.inwx-dns.config.sharedSecret",
+        "secret": true
+      },
+      {
+        "name": "sandbox",
+        "valueType": "text",
+        "labelKey": "plugin.inwx-dns.config.sandbox"
+      }
+    ]
+  }
+}

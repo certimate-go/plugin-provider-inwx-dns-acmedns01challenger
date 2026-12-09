@@ -1,0 +1,8 @@
+{
+  "plugin.inwx-dns.name": "INWX",
+  "plugin.inwx-dns.description": "通过 INWX 完成 ACME DNS-01 验证。",
+  "plugin.inwx-dns.access.username": "用户名",
+  "plugin.inwx-dns.access.password": "密码",
+  "plugin.inwx-dns.config.sharedSecret": "共享 密钥",
+  "plugin.inwx-dns.config.sandbox": "沙盒"
+}

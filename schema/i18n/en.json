@@ -1,0 +1,8 @@
+{
+  "plugin.inwx-dns.name": "INWX",
+  "plugin.inwx-dns.description": "ACME DNS-01 via INWX.",
+  "plugin.inwx-dns.access.username": "Username",
+  "plugin.inwx-dns.access.password": "Password",
+  "plugin.inwx-dns.config.sharedSecret": "shared secret related to 2FA",
+  "plugin.inwx-dns.config.sandbox": "Activate the sandbox (boolean)"
+}

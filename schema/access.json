@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "inwx-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "username",
+        "valueType": "text",
+        "labelKey": "plugin.inwx-dns.access.username",
+        "required": true
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.inwx-dns.access.password",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}
